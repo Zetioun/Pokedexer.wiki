@@ -33,6 +33,7 @@ As you can see I choose a very small sample size. It all depends on what sample 
 When this program enters a website it downloads the whole page as text. And then filters out the text by the appropriate regex. Some good resources for finding proper regex:<br>
 https://regex101.com/<br>
 http://regexone.com/<br>
+Just past in the whole website into regex101 and try to create the regex in the text field at the top. Good luck :)
 <h4>stepLatitude & stepLongitude</h4>
 It's how far you want to go. What it means is how many samples you want it to take in latitude and longitude.
 Keep this small (2 to 6). The more samples you take the more you have to wait.
