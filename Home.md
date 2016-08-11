@@ -1,4 +1,4 @@
-##Pokedexer - Wiki 
+##Pokedexer - Wiki (UNDER CONSTRUCTIONS)
 This software will give you a huge list of pokemon nearby and their coordinates.
 <br>
 <h2><a name="Requirements">Requirements</a></h2>
