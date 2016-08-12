@@ -42,6 +42,6 @@ Keep this small (2 to 6). The more samples you take the more you have to wait.
 <h4>Formula</h4>
 How URL formula works:<br>
 VAR1+((Move in Latitiude)\*(Steps in latitude))<br>
-VAR2+(Move in Longitude)\*(Steps in longitude)<br>
+VAR2+((Move in Longitude)\*(Steps in longitude))<br>
 this will run in two for loops. Where steps will be incremented by one.
 <hr/>
